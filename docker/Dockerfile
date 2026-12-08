@@ -1,6 +1,6 @@
 # Builder image
-# docker buildx imagetools inspect ghcr.io/yoshinorin/docker-sbt:v2.0.10-scala3.9.0jdk25
-FROM ghcr.io/yoshinorin/docker-sbt:v2.0.10-scala3.9.0jdk25@sha256:3e57011a0214fc4a8e135ebe65e89eb91f98d06f88760b7fe56ca71bfc8b8be2 as builder
+# docker buildx imagetools inspect ghcr.io/yoshinorin/docker-sbt:v2.1.2-scala3.9.0jdk25
+FROM ghcr.io/yoshinorin/docker-sbt:v2.1.2-scala3.9.0jdk25@sha256:cc541381bb3f36e2bfa6c7e16398c8a311da2c8d282bc8e7a9e7fd6709fd9546 as builder
 
 LABEL maintainer="yoshinorin"
 ENV QUALTET_VERSION="v3.4.0"
@@ -20,8 +20,8 @@ RUN sh docker/commit-hash.sh \
 
 
 # Runtime image
-# docker buildx imagetools inspect eclipse-temurin:25.0.4.1_1-jre-resolute
-FROM eclipse-temurin:25.0.4.1_1-jre-resolute@sha256:41d9263c0d5b2a74d89af6e29e73b04298bc65e3cb705d03e9e2271ef49fef84
+# docker buildx imagetools inspect eclipse-temurin:25.0.5.1_2-jdk-resolute
+FROM eclipse-temurin:25.0.5.1_2-jdk-resolute@sha256:0b7981c0306dc94e3ecb33daa687a2c0f6f9b8f47b099c0b5f808e2cd84ebbd2
 
 WORKDIR /usr/opt/qualtet
 

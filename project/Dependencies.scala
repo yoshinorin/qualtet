@@ -2,11 +2,11 @@ import sbt.*
 
 object Dependencies {
 
-  val jsoniterVersion = "2.41.6"
+  val jsoniterVersion = "2.45.0"
   val doobieVersion = "1.0.0-RC13"
   val jwtScalaVersion = "11.0.4"
-  val flywayVersion = "13.10.3"
-  val http4sVersion = "1.0.0-M49"
+  val flywayVersion = "13.13.0"
+  val http4sVersion = "1.0.0-M50"
   val log4catsVersion = "2.8.0"
   val otel = "1.64.0"
   val otel4s = "1.1.0"
@@ -31,20 +31,20 @@ object Dependencies {
     "com.github.plokhotnyuk.jsoniter-scala" %% "jsoniter-scala-core" % jsoniterVersion,
     "com.github.plokhotnyuk.jsoniter-scala" %% "jsoniter-scala-macros" % jsoniterVersion % "compile-internal",
     "com.github.plokhotnyuk.jsoniter-scala" %% "jsoniter-scala-macros" % jsoniterVersion % "test-internal",
-    "org.mariadb.jdbc" % "mariadb-java-client" % "3.5.10",
+    "org.mariadb.jdbc" % "mariadb-java-client" % "3.5.11",
     "org.typelevel" %% "doobie-core" % doobieVersion,
     "org.typelevel" %% "doobie-hikari" % doobieVersion,
     // "org.tpolecat" %% "doobie-scalatest" % doobieVersion % Test,
-    "org.wvlet.airframe" %% "airframe-ulid" % "2026.2.4",
+    "org.wvlet.airframe" %% "airframe-ulid" % "2026.2.5",
     "com.github.ben-manes.caffeine" % "caffeine" % "3.3.1",
     "org.flywaydb" % "flyway-core" % flywayVersion,
     "org.flywaydb" % "flyway-mysql" % flywayVersion,
-    "ch.qos.logback" % "logback-classic" % "1.6.5",
+    "ch.qos.logback" % "logback-classic" % "1.6.8",
     "net.logstash.logback" % "logstash-logback-encoder" % "9.0",
     "org.codehaus.janino" % "janino" % "3.1.12",
-    "org.springframework.security" % "spring-security-core" % "7.1.1",
+    "org.springframework.security" % "spring-security-core" % "7.1.3",
     "org.slf4j" % "slf4j-api" % "2.0.20",
     "org.scalatest" %% "scalatest" % "3.2.20" % "test",
-    "org.mockito" % "mockito-core" % "5.24.0" % "test"
+    "org.mockito" % "mockito-core" % "5.25.0" % "test"
   )
 }
