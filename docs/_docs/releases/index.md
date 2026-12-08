@@ -5,7 +5,8 @@ title: Releases
 
 | Version | Code name | Released at |
 | --- | --- | --- |
-| [v3.4.0](https://github.com/yoshinorin/qualtet/releases/tag/v3.4.0)                        | Epimorphism Euphorbia    | -                      |
+| [v3.5.0](https://github.com/yoshinorin/qualtet/releases/tag/v3.5.0)                        | Functorial Freesia       | -                      |
+| [v3.4.0](https://github.com/yoshinorin/qualtet/releases/tag/v3.4.0)                        | Epimorphism Euphorbia    | 2026-08-04T22:56:00Z   |
 | [v3.3.0](https://github.com/yoshinorin/qualtet/releases/tag/v3.3.0)                        | Deterministic Dahlia     | 2026-06-17T11:22:53Z   |
 | [v3.2.0](https://github.com/yoshinorin/qualtet/releases/tag/v3.2.0)                        | Composable Campanula     | 2026-03-07T22:45:19Z   |
 | [v3.1.0](https://github.com/yoshinorin/qualtet/releases/tag/v3.1.0)                        | Bounded Begonia          | 2026-02-11T02:23:19Z   |

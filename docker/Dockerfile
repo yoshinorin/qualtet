@@ -3,7 +3,7 @@
 FROM ghcr.io/yoshinorin/docker-sbt:v2.1.2-scala3.9.0jdk25@sha256:cc541381bb3f36e2bfa6c7e16398c8a311da2c8d282bc8e7a9e7fd6709fd9546 as builder
 
 LABEL maintainer="yoshinorin"
-ENV QUALTET_VERSION="v3.4.0"
+ENV QUALTET_VERSION="v3.5.0"
 
 RUN apt update -y \
   && apt upgrade -y \
